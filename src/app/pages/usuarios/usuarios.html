@@ -1,0 +1,22 @@
+
+
+<label for="cantidad"> Cantidad de usuarios:</label>
+
+<input
+    id="cantidad"
+    type="number"
+    [(ngModel)]="cantidad"
+    min="1"
+    placeholder="Ejemplo: 5"
+/>
+
+<button (click)="cargarUsuarios()"> Cargar </button>
+
+<hr />
+
+<div *ngFor="let user of usuarios"> {{ user.name.first}} {{ user.name.last }} - {{ user.dob.age }} - {{ user.location.country}} - <button > Tarjeta </button> </div>
+
+<hr />
+
+
+
